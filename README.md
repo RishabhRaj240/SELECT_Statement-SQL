@@ -16,7 +16,7 @@ A beginner-friendly SQL practice project using the Parks and Recreation database
 - SQL
 - MySQL Workbench
 
-## 📸 Screenshot
+## 🗄 Query
 
 <img width="1094" height="675" alt="Screenshot 2026-12-23 at 10 20 23 PM" src="https://github.com/user-attachments/assets/319b52d4-98b3-46d5-b27e-6173cee3e75a" />
 
